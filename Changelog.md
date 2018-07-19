@@ -1,3 +1,11 @@
+## v0.1.1
+#### 18 July 2018
+* [dependency] Updated uuid to 3.3.2 ([pull request](https://github.com/gabrieltanchen/finance-api/pull/17)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/f14c37d4365dc8b8c15a32f77490e3b69cf6e693))
+* [devDependency] Updated babel-eslint to 8.2.6 ([pull request](https://github.com/gabrieltanchen/finance-api/pull/19)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/112b558c239888afdea8873e8247116b63462b6a))
+* [devDependency] Updated eslint-plugin-jsx-a11y to 6.1.1 ([pull request](https://github.com/gabrieltanchen/finance-api/pull/20)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/a050c40da6c35eeb146f7d4a632ef993a5dd80df))
+
+***
+
 ## v0.1.0
 #### 26 June 2018
 * [feature] Code Climate integration ([pull request](https://github.com/gabrieltanchen/finance-api/pull/2)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/bb7138ce5329853c7cdae59a512cad8628ee6f87))
