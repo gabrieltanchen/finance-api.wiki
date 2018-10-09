@@ -1,3 +1,13 @@
+## v0.3.0
+#### 9 October 2018
+* [feature] Vendors ([pull request](https://github.com/gabrieltanchen/finance-api/pull/40)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/985792fdfd90609edb2603caefeaf080bc565f6c))
+* [dependency] Updated dotenv to 6.1.0 ([pull request](https://github.com/gabrieltanchen/finance-api/pull/39)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/bf74c0d5f1248f12b91d4549d4e88a4ca0968fc9))
+* [dependency] Updated pg to 7.5.0 ([pull request](https://github.com/gabrieltanchen/finance-api/pull/37)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/64ee8bcce56d7e60f09c2d3ef60d7d18b9677571))
+* [devDependency] Updated babel-eslint to 10.0.1 ([pull request](https://github.com/gabrieltanchen/finance-api/pull/36)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/bdc3a8077b8a5486db760fc5549454a7efa79367))
+* [devDependency] Updated eslint-plugin-jsx-a11y to 6.1.2 ([pull request](https://github.com/gabrieltanchen/finance-api/pull/38)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/ec60bd66a06179272cee3a2a7ca2dd9cb39dff13))
+
+***
+
 ## v0.2.0
 #### 26 September 2018
 * [feature] Categories ([pull request](https://github.com/gabrieltanchen/finance-api/pull/29)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/cf32701d15229cbf860e9e6bd4081715f7cc91bd))
