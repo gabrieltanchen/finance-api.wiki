@@ -1,3 +1,9 @@
+## v0.3.1
+#### 10 October 2018
+* [tests] Added missing vendor model tests ([pull request](https://github.com/gabrieltanchen/finance-api/pull/41)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/650c758d8b2a6c31eb705a053a16a8185c5f992b))
+
+***
+
 ## v0.3.0
 #### 9 October 2018
 * [feature] Vendors ([pull request](https://github.com/gabrieltanchen/finance-api/pull/40)) ([commit](https://github.com/gabrieltanchen/finance-api/commit/985792fdfd90609edb2603caefeaf080bc565f6c))
